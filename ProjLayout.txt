@@ -1,0 +1,38 @@
+/ecs
+    /entity
+        entity.h
+        entity.c
+
+    /components
+        position.h
+        position.c
+        velocity.h
+        velocity.c
+        health.h
+        health.c
+        ... (each component type)
+
+    /sparse_set
+        sparse_set.h
+        sparse_set.c
+
+    /systems
+        movement_system.h
+        movement_system.c
+        combat_system.h
+        combat_system.c
+        render_system.h
+        render_system.c
+        ... (each system)
+
+    /world
+        world.h
+        world.c
+
+/include
+    ecs.h          (public ECS API)
+
+/src
+    main.c
+
+/build
